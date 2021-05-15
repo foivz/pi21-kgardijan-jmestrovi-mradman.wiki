@@ -1,1 +1,11 @@
-Welcome to the pi21-kgardijan-jmestrovi-mradman wiki!
+Projekt iz kolegija Programsko inženjerstvo (PI)
+
+
+Oznaka tima: ...
+
+Članovi tima:
+# Josipa Meštrović
+
+Karlo Gardijan
+
+Mateo Radman
