@@ -1,6 +1,7 @@
 Projekt iz kolegija Programsko inženjerstvo (PI)
+------------------------------------------------
 
-**Ime projekta**: Aplikacija za rad restorana
+# Aplikacija za rad restorana
 
 **Mentor**: dr. sc. Stapić Zlatko
 
