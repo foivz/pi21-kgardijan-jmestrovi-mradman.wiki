@@ -19,10 +19,10 @@ Prije korištenje aplikacije je potrebno se prijaviti te nakon toga ovisno o koj
 Klasična razmjena informacija unutar restorana je vrlo spora te nepraktična, a u najgorem slučaju može doći do gubljenja informacija. Naša aplikacija omogućava lakše pravljenje narudžbi te njihovo slanje kuhinji na daljnju obradu. Na takav način se osigurava integritet dobivenih informacija. Unutar aplikacije se također može pregledati jelovnik te još njime upravljati i mijenjati sadržaj. Dodavanje rezervacija je lakše i efikasnije unutar aplikacije nego pisanje na papire ili knjige koje se vrlo laku mogu izgubiti. Pregled i sama potvrda pojedine rezervacije je time jednostavnija. Budući da je aplikacija za zaposlenike, uloga admin ima mogućnost upravljati svim zaposlenicima i praviti njihove smjene dok uloga superadmin ima mogućnost upravljanja osobama koje imaju ulogu admin.
 
 ## Tehnologije i oprema
-Visual Studio 2019 - IDE okruženje, C#, .NET
-MSSQL, SQL Server Express - kreiranje lokalne baze podataka
-GitHub, GitHub Classroom - okruženje za razvoj softwera i za komunikaciju
-Word, Visual Paradigm - dokumentacija
+* Visual Studio 2019 - IDE okruženje, C#, .NET
+* MSSQL, SQL Server Express - kreiranje lokalne baze podataka
+* GitHub, GitHub Classroom - okruženje za razvoj softwera i za komunikaciju
+* Word, Visual Paradigm - dokumentacija
 
 
 
