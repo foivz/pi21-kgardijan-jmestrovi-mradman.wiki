@@ -25,7 +25,7 @@ Klasična razmjena informacija unutar restorana je vrlo spora te nepraktična, a
 * Word, Visual Paradigm - dokumentacija
 
 ## Sadržaj
-1. 
+1. **[Projektna dokumentacija](https://github.com/foivz/pi21-kgardijan-jmestrovi-mradman/wiki/1.-Projektna-dokumentacija)**
 2. 
 
 
