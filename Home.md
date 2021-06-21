@@ -12,6 +12,18 @@ Ovu aplikaciju smo zamislili kao aplikaciju koja služi za pomoć svakodnevnom r
 **Mentor**: dr. sc. Stapić Zlatko
 
 ## Opis aplikacijske domene
+Ovaj projekt je usmjeren na izradu aplikacije koja će zaposlenicima olakšati kreiranje i pregled narudžbi, izdavanje računa, pregled i izmjenu jelovnika, prikaz statistike, dodavanje rezervacija te upravljanje zaposlenicima. 
+
+Prije korištenje aplikacije je potrebno se prijaviti te nakon toga ovisno o kojoj ulozi ulogirani zaposlenik posjeduje nude mu se različite mogućnosti i funkcije koje može koristiti. Time se osigurava da zaposlenici izvršavaju one obaveze za koje je zadužen. Naša aplikacija ima tri moguće uloge: superadmin, admin i zaposlenik.
+
+Klasična razmjena informacija unutar restorana je vrlo spora te nepraktična, a u najgorem slučaju može doći do gubljenja informacija. Naša aplikacija omogućava lakše pravljenje narudžbi te njihovo slanje kuhinji na daljnju obradu. Na takav način se osigurava integritet dobivenih informacija. Unutar aplikacije se također može pregledati jelovnik te još njime upravljati i mijenjati sadržaj. Dodavanje rezervacija je lakše i efikasnije unutar aplikacije nego pisanje na papire ili knjige koje se vrlo laku mogu izgubiti. Pregled i sama potvrda pojedine rezervacije je time jednostavnija. Budući da je aplikacija za zaposlenike, uloga admin ima mogućnost upravljati svim zaposlenicima i praviti njihove smjene dok uloga superadmin ima mogućnost upravljanja osobama koje imaju ulogu admin.
+
+## Tehnologije i oprema
+Visual Studio 2019 - IDE okruženje, C#, .NET
+MSSQL, SQL Server Express - kreiranje lokalne baze podataka
+GitHub, GitHub Classroom - okruženje za razvoj softwera i za komunikaciju
+Word, Visual Paradigm - dokumentacija
+
 
 
 
