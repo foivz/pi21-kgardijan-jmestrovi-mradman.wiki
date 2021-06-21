@@ -1,4 +1,5 @@
 # Aplikacija za rad restorana
+## Informacije o projektu
 
 **Mentor**: dr. sc. Stapić Zlatko
 
