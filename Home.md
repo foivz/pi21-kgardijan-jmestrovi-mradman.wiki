@@ -11,3 +11,8 @@ Ovu aplikaciju smo zamislili kao aplikaciju koja služi za pomoć svakodnevnom r
 
 **Mentor**: dr. sc. Stapić Zlatko
 
+## Opis aplikacijske domene
+
+
+
+
