@@ -24,6 +24,10 @@ Klasična razmjena informacija unutar restorana je vrlo spora te nepraktična, a
 * GitHub, GitHub Classroom - okruženje za razvoj softwera i za komunikaciju
 * Word, Visual Paradigm - dokumentacija
 
+## Sadržaj
+1. 
+2. 
+
 
 
 
