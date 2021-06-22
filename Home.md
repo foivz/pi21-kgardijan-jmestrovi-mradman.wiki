@@ -1,4 +1,6 @@
 # Aplikacija za rad restorana
+![Test](https://github.com/foivz/pi21-kgardijan-jmestrovi-mradman/blob/master/Documentation/restoran.png)
+
 ## Informacije o projektu
 Ovu aplikaciju smo zamislili kao aplikaciju koja služi za pomoć svakodnevnom radu i vođenju restorana. Mnogi restorani gube vrijeme i energiju osoblja zbog spore i neefikasne komunikacije te ćemo ovom aplikacijom taj proces ubrzati.
 
