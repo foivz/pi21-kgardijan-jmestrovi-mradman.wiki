@@ -29,7 +29,6 @@ Klasična razmjena informacija unutar restorana je vrlo spora te nepraktična, a
 ## Sadržaj
 1. **[Projektna dokumentacija](https://github.com/foivz/pi21-kgardijan-jmestrovi-mradman/wiki/1.-Projektna-dokumentacija)**
 2. **[Tehnička dokumentacija](https://github.com/foivz/pi21-kgardijan-jmestrovi-mradman/wiki/2.-Tehni%C4%8Dka-dokumentacija)**
-3. **[Korisnička dokumentacija](https://github.com/foivz/pi21-kgardijan-jmestrovi-mradman/wiki/3.-Korisni%C4%8Dka-dokumentacija)**
 
 
 
